@@ -4061,7 +4061,8 @@
         ],
         "usageType": [
           "openSource"
-        ]
+        ],
+        "exemptionText": ""
       },
       "repositoryURL": "https://github.com/DSACMS/fast-facts-2.0",
       "repositoryHost": "github.com/DSACMS",
@@ -4071,7 +4072,7 @@
       "disclaimerURL": "",
       "disclaimerText": "",
       "vcs": "git",
-      "laborHours": 5090,
+      "laborHours": 5144,
       "reuseFrequency": {
         "forks": 0,
         "clones": 0
@@ -4099,8 +4100,8 @@
       "partners": [],
       "date": {
         "created": "2026-03-17T15:36:33Z",
-        "lastModified": "2026-09-18T16:35:50Z",
-        "metadataLastUpdated": "2026-10-01T04:14:14.205Z"
+        "lastModified": "2026-10-22T15:33:57Z",
+        "metadataLastUpdated": "2026-11-01T04:29:16.394Z"
       },
       "tags": [
         "dsacms-tier2"
@@ -5053,7 +5054,7 @@
     {
       "organization": "Centers for Medicare & Medicaid Services",
       "name": "iv-cbv-payroll",
-      "version": "0.19.0",
+      "version": "0.20.0",
       "description": "Consent-Based Verification (CBV) is a prototype that allows benefit applicants to verify their income directly using payroll providers. It is currently being piloted for testing and validation purposes.",
       "longDescription": "Consent-Based Verification (CBV) is a prototype that allows benefit applicants to verify their income directly using payroll providers. It is currently being piloted for testing and validation purposes.",
       "status": "Production",
@@ -8673,9 +8674,10 @@
     {
       "organization": "HHS",
       "name": "simpler-grants-protocol",
-      "version": "",
+      "version": "@common-grants/sdk@0.9.1",
       "description": "A common standard for sharing data in the grant ecosystem.",
       "longDescription": "",
+      "status": "",
       "permissions": {
         "licenses": [
           {
@@ -8685,7 +8687,8 @@
         ],
         "usageType": [
           "openSource"
-        ]
+        ],
+        "exemptionText": ""
       },
       "repositoryURL": "https://github.com/HHS/simpler-grants-protocol",
       "repositoryHost": "github",
@@ -8695,7 +8698,7 @@
       "disclaimerURL": "",
       "disclaimerText": "",
       "vcs": "git",
-      "laborHours": 16525,
+      "laborHours": 18477,
       "reuseFrequency": {
         "forks": 13,
         "clones": 0
@@ -8723,8 +8726,8 @@
       "partners": [],
       "date": {
         "created": "2024-12-19T21:14:35Z",
-        "lastModified": "2026-09-24T18:58:13Z",
-        "metadataLastUpdated": "2026-10-01T00:03:17.009Z"
+        "lastModified": "2026-10-30T22:11:19Z",
+        "metadataLastUpdated": "2026-11-01T00:03:26.523Z"
       },
       "tags": [
         "api",
@@ -8732,7 +8735,8 @@
         "standards"
       ],
       "contact": {
-        "email": "simpler@grants.gov"
+        "email": "simpler@grants.gov",
+        "name": ""
       },
       "feedbackMechanism": "https://github.com/HHS/simpler-grants-protocol/issues",
       "AIUseCaseID": "0",
@@ -8745,7 +8749,7 @@
       "systems": [],
       "subsetInHealthcare": [],
       "userType": [],
-      "maturityModelTier": 0
+      "maturityModelTier": 3
     },
     {
       "organization": "U.S. General Services Administration",

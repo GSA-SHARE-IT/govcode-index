@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "next_number": 682,
+    "next_number": 684,
     "records": {
         "USEPA_.NET-DfE-Data-Sample-Envirofacts-API.json": {
             "name": "USEPA/.NET-DfE-Data-Sample-Envirofacts-API",
@@ -3406,6 +3406,16 @@
             "name": "USEPA/workshops",
             "repositoryURL": "https://github.com/USEPA/workshops.git/",
             "govcode_id": "2026-EPA-000681"
+        },
+        "USEPA_CASToolHelperPckg.json": {
+            "name": "USEPA/CASToolHelperPckg",
+            "repositoryURL": "https://github.com/USEPA/CASToolHelperPckg.git/",
+            "govcode_id": "2026-EPA-000682"
+        },
+        "USEPA_RBEROSTV2D.json": {
+            "name": "USEPA/RBEROSTV2D",
+            "repositoryURL": "https://github.com/USEPA/RBEROSTV2D.git/",
+            "govcode_id": "2026-EPA-000683"
         }
     },
     "pending": {}
