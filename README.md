@@ -1,6 +1,6 @@
 # govcode-index
 
-Dataset for the SHARE IT Federal Source Code Inventory
+Dataset for the SHARE IT Federal Source Code Inventory comprised of agency software inventories (`code.json`s aggregated into agency-index.json files)
 
 ## About the Project
 
