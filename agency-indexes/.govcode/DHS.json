@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "next_number": 496,
+    "next_number": 497,
     "records": {
         "pshtt.json": {
             "name": "pshtt",
@@ -2476,6 +2476,11 @@
             "name": "design-system",
             "repositoryURL": "https://github.com/US-CBP/design-system.git",
             "govcode_id": "2026-DHS-000495"
+        },
+        "Detection_Rules.json": {
+            "name": "Detection_Rules",
+            "repositoryURL": "https://github.com/cisagov/Detection_Rules.git",
+            "govcode_id": "2026-DHS-000496"
         }
     },
     "pending": {}

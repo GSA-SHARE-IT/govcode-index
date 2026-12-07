@@ -1,0 +1,81 @@
+{
+    "govcode_id": "2026-HHS-000689",
+    "organization": "Centers for Medicare & Medicaid Services",
+    "name": "nist-decoder-ring-cisa",
+    "description": "This repository hosts the Zero Trust Decoder Ring, an open-source, three-tier web application maintained by the Centers for Medicare & Medicaid Services. It gives security and compliance teams at any federal agency a visual crosswalk from the NIST SP 800-53 Rev 5.2.0 security and privacy controls to the CISA Zero Trust Maturity Model 2.0.",
+    "longDescription": "This repository hosts the Zero Trust Decoder Ring, an open-source, three-tier web application maintained by the Centers for Medicare & Medicaid Services. It gives security and compliance teams at any federal agency a visual crosswalk from the NIST SP 800-53 Rev 5.2.0 security and privacy controls to the CISA Zero Trust Maturity Model 2.0. Open any control to read the catalog's own statement and discussion beside the Zero Trust pillars, functions and maturity stages it supports, with the guidance and references for each stage.",
+    "status": "Production",
+    "permissions": {
+        "licenses": [
+            {
+                "name": "CC0-1.0",
+                "URL": "https://github.com/CMS-Enterprise/nist-decoder-ring-cisa/blob/main/LICENSE.md"
+            }
+        ],
+        "usageType": [
+            "openSource"
+        ]
+    },
+    "repositoryURL": "https://github.com/CMS-Enterprise/nist-decoder-ring-cisa",
+    "repositoryHost": "github.com/CMS-Enterprise",
+    "repositoryVisibility": "public",
+    "vcs": "git",
+    "laborHours": 25863.94,
+    "reuseFrequency": {
+        "forks": 0,
+        "clones": 0
+    },
+    "platforms": [
+        "web"
+    ],
+    "categories": [
+        "compliance-management"
+    ],
+    "softwareType": "standalone/web",
+    "languages": [
+        "Shell",
+        "Dockerfile",
+        "Makefile",
+        "JavaScript",
+        "TypeScript",
+        "CSS",
+        "HCL",
+        "Python"
+    ],
+    "maintenance": "contract",
+    "contractNumber": [],
+    "SBOM": "https://github.com/CMS-Enterprise/nist-decoder-ring-cisa/network/dependencies",
+    "date": {
+        "created": "2026-11-04T23:34:12Z",
+        "lastModified": "2026-12-03T17:24:04Z",
+        "metadataLastUpdated": "2026-12-03T17:24:04Z"
+    },
+    "tags": [
+        "zero-trust",
+        "decoder-ring",
+        "zt"
+    ],
+    "contact": {
+        "email": "ISPGZeroTrust@cms.hhs.gov",
+        "name": "CMS ISPG Zero Trust Team"
+    },
+    "feedbackMechanism": "https://github.com/CMS-Enterprise/nist-decoder-ring-cisa/issues",
+    "AIUseCaseID": "0",
+    "localisation": false,
+    "repositoryType": "application",
+    "userInput": true,
+    "group": "CMS/OIT/ISPG",
+    "projects": [
+        "zero-trust"
+    ],
+    "systems": [],
+    "subsetInHealthcare": [
+        "operational"
+    ],
+    "userType": [
+        "government"
+    ],
+    "maturityModelTier": 3,
+    "fismaLevel": "low",
+    "version": "0.1.18"
+}

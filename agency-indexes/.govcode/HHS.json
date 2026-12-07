@@ -1,6 +1,6 @@
 {
     "version": 1,
-    "next_number": 688,
+    "next_number": 691,
     "records": {
         "pillbox_docs.json": {
             "name": "pillbox_docs",
@@ -3436,6 +3436,21 @@
             "name": "shareit",
             "repositoryURL": "https://github.com/HHS/shareit",
             "govcode_id": "2026-HHS-000687"
+        },
+        "Indelegible.json": {
+            "name": "Indelegible",
+            "repositoryURL": "https://github.com/DSACMS/indelegible",
+            "govcode_id": "2026-HHS-000688"
+        },
+        "nist-decoder-ring-cisa.json": {
+            "name": "nist-decoder-ring-cisa",
+            "repositoryURL": "https://github.com/CMS-Enterprise/nist-decoder-ring-cisa",
+            "govcode_id": "2026-HHS-000689"
+        },
+        "outbounder.json": {
+            "name": "outbounder",
+            "repositoryURL": "https://github.com/DSACMS/outbounder",
+            "govcode_id": "2026-HHS-000690"
         }
     },
     "pending": {}

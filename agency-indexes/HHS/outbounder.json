@@ -1,0 +1,80 @@
+{
+    "govcode_id": "2026-HHS-000690",
+    "organization": "Centers for Medicare & Medicaid Services",
+    "name": "outbounder",
+    "description": "A CLI that checks a repository against the CMS OSPO outbound checklist and returns the checklist with the results filled in.",
+    "longDescription": "outbounder checks a repository before it goes public. It reviews repository hygiene (required files and sections), validates code.json against the CMS schema and checks that it agrees with the repo, and scans the full commit history, including old pull requests, for secrets, internal URLs and IP addresses, PII/PHI, data files and files that shouldn't be there. It writes checklist.md, the official outbound checklist with results and plain fix instructions filled in, and report.json for agents. It only reads the repository, gives the same result to everyone who runs it, never reports a pass it couldn't check, and never shows secrets.",
+    "status": "Development",
+    "permissions": {
+        "licenses": [
+            {
+                "name": "CC0-1.0",
+                "URL": "https://github.com/DSACMS/outbounder/blob/main/LICENSE"
+            }
+        ],
+        "usageType": [
+            "openSource"
+        ],
+        "exemptionText": ""
+    },
+    "repositoryURL": "https://github.com/DSACMS/outbounder",
+    "repositoryHost": "github.com/DSACMS",
+    "repositoryVisibility": "public",
+    "vcs": "git",
+    "laborHours": [
+        0
+    ],
+    "reuseFrequency": {
+        "forks": 0,
+        "clones": 0
+    },
+    "platforms": [
+        "linux",
+        "mac",
+        "windows"
+    ],
+    "categories": [
+        "healthcare"
+    ],
+    "softwareType": "standalone/other",
+    "languages": [
+        "TypeScript"
+    ],
+    "maintenance": "internal",
+    "contractNumber": [],
+    "SBOM": "https://github.com/DSACMS/outbounder/network/dependencies",
+    "date": {
+        "created": "2026-12-02T19:39:58Z",
+        "lastModified": "2026-12-02T19:55:36Z",
+        "metaDataLastUpdated": "2026-12-02T19:55:36Z"
+    },
+    "tags": [
+        "ospo",
+        "outbound",
+        "open-source",
+        "cli",
+        "compliance",
+        "secret-scanning",
+        "code-json"
+    ],
+    "contact": {
+        "email": "opensource@cms.hhs.gov",
+        "name": "CMS Open Source Program Office"
+    },
+    "feedbackMechanism": "https://github.com/DSACMS/outbounder/issues",
+    "AIUseCaseID": "0",
+    "localisation": false,
+    "repositoryType": "tools",
+    "userInput": false,
+    "fismaLevel": "low",
+    "group": "CMS/OA/DSAC",
+    "projects": [],
+    "systems": [],
+    "subsetInHealthcare": [
+        "operational"
+    ],
+    "userType": [
+        "government"
+    ],
+    "maturityModelTier": 2
+}
